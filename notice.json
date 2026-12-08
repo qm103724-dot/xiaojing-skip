@@ -1,12 +1,12 @@
 {
-  "version": "13.33",
-  "title": "小鲸跳过 v13.33 更新公告",
-  "notes": "⚠ 如果你是 13.18 及更早的版本，可能收不到公告/更新提示，请手动升级到最新版。\n\nv13.33 更新公告\n\n· 界面简约化：次级按钮全部改成列表行样式\n· 每页只保留一个蓝色主按钮，其余都是浅色行\n· 卡片更紧凑，一屏能看到更多内容\n\n感谢各位的使用！",
-  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.33/xiaojing-skip-v13.33.apk",
+  "version": "13.34",
+  "title": "小鲸跳过 v13.34 更新公告",
+  "notes": "⚠ 如果你是 13.18 及更早的版本，可能收不到公告/更新提示，请手动升级到最新版。\n\nv13.34 更新公告\n\n· 修复：切换「模式」或「功耗档」后，按钮高亮不跟着变的问题\n· 现在选中哪个，哪个就是蓝色高亮\n\n感谢各位的使用！",
+  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.34/xiaojing-skip-v13.34.apk",
   "owner": {
-    "version": "13.33",
-    "title": "主人专属版 v13.33",
-    "notes": "专属版私发（找小鲸要）。\n\n· 简约列表行界面\n· 专属彩蛋轮换",
+    "version": "13.34",
+    "title": "主人专属版 v13.34",
+    "notes": "专属版私发（找小鲸要）。",
     "url": ""
   }
 }
