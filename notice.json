@@ -1,6 +1,6 @@
 {
-  "version": "13.2",
+  "version": "13.3",
   "title": "小鲸跳过 更新公告",
-  "notes": "感谢各位的使用！\n\n· 修复在 DSH 等应用内误点的问题\n· 新增学习模式：手动跳过一次就自动记住\n· 规则库升级：289 条 / 168 个应用\n· 界面改为毛玻璃 + 底部导航\n· 新增下拉刷新、订阅检查、暂停 1 小时\n\n点击下方按钮可下载最新版；安装时如提示未知来源，请允许。",
-  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.2/xiaojing-skip-v13.2.apk"
+  "notes": "感谢各位的使用！\n\n· 应用内更新：发现新版本可直接在 App 里下载并安装\n· 修复在 DSH 等应用内误点\n· 学习模式：手动跳过一次就自动记住\n· 规则库 289 条 / 168 个应用\n· 毛玻璃界面 + 底部导航\n\n点下方按钮即可更新；安装时请允许未知来源。",
+  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.3/xiaojing-skip-v13.3.apk"
 }
