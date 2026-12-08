@@ -1,12 +1,12 @@
 {
-  "version": "13.16",
-  "title": "小鲸跳过 更新公告",
-  "notes": "感谢各位的使用！\n\n· 暂停跳过改成开关，还能自己设时长\n· 首页小贴士 / 彩蛋照旧\n\n安装时请允许未知来源。",
-  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.16/xiaojing-skip-v13.16.apk",
+  "version": "13.17",
+  "title": "小鲸跳过 v13.17 更新公告",
+  "notes": "本次更新（v13.17）新东西有点多：\n\n· 成功率看板：每条跳过按钮成功/失败都记录，连错 3 次自动停用\n· 误点自救：点错跳到别的页面会自己按返回撤回来\n· 配置分享码：调好的设置可以导出成一段码，群友粘贴就同步\n· 分应用策略：某个 App 可以单独设 不跳 / 更激进\n· 省时成就：首页显示已帮你省下多少分钟\n· 音量下键双击：暂停 / 恢复 30 分钟\n· 暂停改成开关，时长自己填\n\n感谢各位的使用！",
+  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.17/xiaojing-skip-v13.17.apk",
   "owner": {
-    "version": "13.16",
-    "title": "主人专属版更新",
-    "notes": "专属版一起更新。",
-    "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.16/xiaojing-skip-owner-13.16.apk"
+    "version": "13.17",
+    "title": "主人专属版 v13.17",
+    "notes": "专属版一起更新：\n\n· 成功率看板 + 自动降级\n· 误点自救\n· 配置分享码\n· 音量键双击暂停\n· 反馈收件箱\n\n覆盖安装即可。",
+    "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.17/xiaojing-skip-owner-13.17.apk"
   }
 }
