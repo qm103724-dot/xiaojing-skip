@@ -1,12 +1,12 @@
 {
-  "version": "13.8",
+  "version": "13.9",
   "title": "小鲸跳过 更新公告",
-  "notes": "感谢各位的使用！\n\n· 新增反馈入口，可以提交问题和建议\n· 应用内更新：新版本直接下载安装\n· 修复部分应用误点\n\n点下方按钮即可更新；安装时请允许未知来源。",
-  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.8/xiaojing-skip-v13.8.apk",
+  "notes": "感谢各位的使用！\n\n· 更新公告发布后立刻生效\n· 应用内更新：点一下直接下载安装\n· 新增反馈入口，可以提问题\n\n安装时请允许未知来源。",
+  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.9/xiaojing-skip-v13.9.apk",
   "owner": {
-    "version": "13.8",
+    "version": "13.9",
     "title": "主人专属版更新",
-    "notes": "本鲸鱼给主人做的专属版也更新啦。\n\n· 反馈收件箱 + 新反馈提醒\n· 点标题 5 次有彩蛋\n\n安装时允许未知来源即可覆盖升级。",
-    "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.8/xiaojing-skip-owner-13.8.apk"
+    "notes": "专属版也一起更新啦。\n\n· 反馈收件箱 + 新反馈提醒\n· 点标题 5 次有彩蛋\n\n覆盖安装即可。",
+    "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.9/xiaojing-skip-owner-13.9.apk"
   }
 }
