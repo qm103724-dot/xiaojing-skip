@@ -5,8 +5,8 @@
   "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.24/xiaojing-skip-v13.24.apk",
   "owner": {
     "version": "13.24",
-    "title": "主人专属版 v13.24",
-    "notes": "⚠ 如果你是 13.18 及更早的版本，可能收不到公告/更新提示，请手动升级到最新版。\n\nv13.24 更新公告\n\n· 极速识别：切到前台后 1.2 秒内每 120ms 扫一次，抓得更快\n· 遍历优化：节点上限 500→350，空节点直接跳过\n· 首页显示「平均识别 X ms」，能直观看到速度\n\n如果觉得反应还不够快，去高级页把「功耗模式」切到「性能」。\n\n感谢各位的使用！",
-    "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.24/xiaojing-skip-owner-13.24.apk"
+    "title": "主人专属版 13.24",
+    "notes": "专属版只通过小鲸私发改包，不在公开页面分发。\n\n有新版本时这里会出现提示，向小鲸要安装包即可。",
+    "url": ""
   }
 }
