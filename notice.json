@@ -1,12 +1,12 @@
 {
-  "version": "13.14",
+  "version": "13.15",
   "title": "小鲸跳过 更新公告",
-  "notes": "感谢各位的使用！\n\n· 彩蛋系统上线：点首页底部版本号 8 下看群，13 下有隐藏彩蛋\n· 首次引导、隐私政策、一键订阅\n\n安装时请允许未知来源。",
-  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.14/xiaojing-skip-v13.14.apk",
+  "notes": "感谢各位的使用！\n\n· 首页新增小贴士，遇到问题先看它\n· 彩蛋仍可点版本号：8 下进群，13 下隐藏彩蛋\n\n安装时请允许未知来源。",
+  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.15/xiaojing-skip-v13.15.apk",
   "owner": {
-    "version": "13.14",
+    "version": "13.15",
     "title": "主人专属版更新",
-    "notes": "专属版一起更新。\n\n· 反馈收件箱 + 提醒\n· 点标题 5 次彩蛋",
-    "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.14/xiaojing-skip-owner-13.14.apk"
+    "notes": "专属版一起更新。\n\n· 小贴士 + 反馈收件箱 + 彩蛋",
+    "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.15/xiaojing-skip-owner-13.15.apk"
   }
 }
