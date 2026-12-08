@@ -1,11 +1,11 @@
 {
-  "version": "13.39",
-  "title": "小鲸跳过 v13.39 更新公告",
-  "notes": "⚠ 如果你是 13.18 及更早的版本，可能收不到公告/更新提示，请手动升级到最新版。\n\nv13.39 更新公告\n\n· 修复「全部功能」面板里切换模式/功耗后圆点不更新的问题\n· 选中的行会淡蓝高亮\n\n感谢各位的使用！",
-  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.39/xiaojing-skip-v13.39.apk",
+  "version": "13.40",
+  "title": "小鲸跳过 v13.40 更新公告",
+  "notes": "⚠ 如果你是 13.18 及更早的版本，可能收不到公告/更新提示，请手动升级到最新版。\n\nv13.40 更新公告\n\n· 设计说明全面重写：规则库 / 四个页面 / 上拉面板 / 跳过策略 / 名单 / 功耗 / 彩蛋 / 发布 / 局限\n· 说明继续随每次构建自动更新（版本号与构建时间自动写入）\n\n感谢各位的使用！",
+  "url": "https://github.com/qm103724-dot/xiaojing-skip/releases/download/v13.40/xiaojing-skip-v13.40.apk",
   "owner": {
-    "version": "13.39",
-    "title": "主人专属版 v13.39",
+    "version": "13.40",
+    "title": "主人专属版 v13.40",
     "notes": "专属版私发（找小鲸要）。",
     "url": ""
   }
